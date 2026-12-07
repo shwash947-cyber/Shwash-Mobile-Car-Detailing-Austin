@@ -1,0 +1,13 @@
+# Shwash Mobile Car Detailing Austin
+
+Luxury, animated landing page targeting the keyword **"shwash mobile car detailing austin"** (Interior + Exterior Car Detailing).
+
+## Files
+- `index.html` – main page (1000+ word SEO article, animated gold/aqua premium theme, responsive images with ALT text)
+- `robots.txt` – allows all crawlers and points to the sitemap
+- `sitemap.xml` – sitemap for https://www.shwash.co/
+- `README.md` – this file
+
+## Deployment
+Upload all files to the website root so they are reachable at `/index.html`, `/robots.txt` and `/sitemap.xml`.
+Submit `https://www.shwash.co/sitemap.xml` in Google Search Console.
